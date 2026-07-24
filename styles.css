@@ -484,3 +484,23 @@ footer.ftr{background:var(--ink);color:oklch(0.78 0.01 260);padding-block:clamp(
 .tb-tx a:hover{color:var(--accent,#2f6fdb)}
 @media (max-width:860px){.topbar-inner{grid-template-columns:repeat(2,1fr)}}
 @media (max-width:480px){.topbar-inner{grid-template-columns:1fr;gap:9px}.topbar-inner{padding:10px 0}}
+
+/* ─────────────  Full-width hero banner (image + centered text)  ───────────── */
+.hero-banner{position:relative;isolation:isolate;display:flex;align-items:center;justify-content:center;
+  min-height:clamp(460px,66vh,650px);text-align:center;overflow:hidden;
+  background:#14171b url("images/mlv-rolls-pallet.png") center/cover no-repeat}
+.hero-banner::before{content:"";position:absolute;inset:0;z-index:-1;
+  background:linear-gradient(180deg,rgba(12,15,19,.68) 0%,rgba(12,15,19,.80) 100%)}
+.hero-banner-inner{max-width:860px;margin:0 auto;padding:70px 0;color:#fff}
+.hero-banner .eyebrow{color:#a9c8ff}
+.hero-banner .eyebrow::before,.hero-banner .eyebrow::after{background:#a9c8ff!important}
+.hero-banner h1{color:#fff;margin-top:20px;font-size:clamp(2rem,4.6vw,3.4rem);line-height:1.08}
+.hero-banner p{color:rgba(255,255,255,.86);max-width:62ch;margin:20px auto 0;font-size:1.1rem;line-height:1.55}
+.hero-banner .hero-cta{margin-top:30px;justify-content:center;flex-wrap:wrap}
+.hero-banner .hero-stats{margin-top:38px;justify-content:center;gap:34px;border-top:1px solid rgba(255,255,255,.18);
+  padding-top:26px;display:flex;flex-wrap:wrap}
+.hero-banner .hstat b{color:#fff}
+.hero-banner .hstat span{color:rgba(255,255,255,.7)}
+.btn--light{background:transparent;border:1.5px solid rgba(255,255,255,.65);color:#fff}
+.btn--light:hover{background:rgba(255,255,255,.14);border-color:#fff;color:#fff}
+@media (max-width:600px){.hero-banner-inner{padding:52px 0}.hero-banner .hero-stats{gap:22px}}
