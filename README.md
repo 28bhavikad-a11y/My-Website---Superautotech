@@ -32,7 +32,7 @@ python3 -m http.server 8000
 ## Conventions
 - **Header/footer** are duplicated inline in every page — edit them with a find/replace across all `.html` files (see `site.js` / `products-data.js` for any shared injected bits).
 - **Logo**: `images/logo-sat.png`, rendered via `<img class="brand-logo">` in the `.brand` block of the header and footer.
-- **Contact**: email `admin@superautotech.com`, WhatsApp/phone `+91 9899090822`.
+- **Contact**: email `info@superautotech.com`, WhatsApp/phone `+91 9899090822`.
 - Adding products: see `ADDING-PRODUCTS.md`. Product template: `_product-template.html`.
 
 ## Generated / non-source files (safe to ignore or regenerate)
