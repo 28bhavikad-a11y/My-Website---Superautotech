@@ -36,6 +36,7 @@
   "@graph": [
     {
       "@type": "Organization",
+      "additionalType": "https://schema.org/Manufacturer",
       "@id": "https://www.superautotech.com/#organization",
       "name": "Super Autotech",
       "url": "https://www.superautotech.com/",
@@ -43,15 +44,22 @@
       "logo": "https://www.superautotech.com/images/logo.png",
       "foundingDate": "2006",
       "email": "info@superautotech.com",
+      "telephone": "+91-9899090822",
+      "knowsAbout": ["Mass loaded vinyl", "Acoustic barrier", "Soundproofing", "EVA heavy layer sheet", "Automotive NVH", "Noise control"],
       "address": {
         "@type": "PostalAddress",
         "addressCountry": "IN"
       },
-      "areaServed": "Worldwide",
+      "areaServed": [
+        { "@type": "Country", "name": "India" },
+        "Worldwide"
+      ],
       "contactPoint": {
         "@type": "ContactPoint",
         "contactType": "sales",
+        "telephone": "+91-9899090822",
         "email": "info@superautotech.com",
+        "areaServed": "IN",
         "availableLanguage": ["en", "hi"]
       }
     },
@@ -191,7 +199,7 @@
 <section class="hero-banner">
   <div class="wrap hero-banner-inner">
     <span class="eyebrow">Mass Loaded Vinyl Manufacturer · Made in India · Since 2006</span>
-    <h1>Super Autotech — noise-control materials, made in India.</h1>
+    <h1>Super Autotech - noise-control materials, made in India.</h1>
     <p>We manufacture mass loaded vinyl and EVA heavy layer sheet for construction, automotive, HVAC and industrial noise control. 20 years of manufacturing, supplied across India and worldwide.</p>
     <div class="hero-cta">
       <a href="https://wa.me/919899090822?text=Hi%20Super%20Autotech%2C%20I'd%20like%20a%20quote%20for%20mass%20loaded%20vinyl." class="btn btn--wa btn--lg" target="_blank" rel="noopener">WhatsApp us <span class="arr">→</span></a>
