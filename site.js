@@ -30,7 +30,7 @@
     var chips = (p.meta || []).map(function (m) { return "<span>" + m + "</span>"; }).join("");
     return '<a class="pcard reveal" href="' + p.page + '">' +
              '<div class="pc-media"><span class="pc-cat">' + p.category + '</span>' +
-               '<image-slot id="pc-' + p.slug + '" src="' + p.image + '" placeholder="' + p.name + '" aria-label="' + p.name + '"></image-slot>' +
+               '<image-slot id="pc-' + p.slug + '" fit="contain" src="' + p.image + '" placeholder="' + p.name + '" aria-label="' + p.name + '"></image-slot>' +
              '</div>' +
              '<div class="pc-body">' +
                '<h3>' + p.name + '</h3>' +
