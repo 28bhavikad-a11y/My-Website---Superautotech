@@ -37,7 +37,7 @@ window.PRODUCTS = [
     category: "Automotive Acoustics",
     tagline: "Thermoformable high-density EVA barrier engineered to cut road, engine and exhaust noise in vehicle cabins.",
     meta: ["EVA", "2 · 3 · 4 · 5 mm", "Thermoformable", "Black"],
-    image: "images/mlv-cutaway.png",
+    image: "images/eva-automotive.webp",
     page: "eva-heavy-layer-sheet.html",
     featured: true
   }
