@@ -17,8 +17,7 @@
     menu.className = "nav-dd-menu";
     menu.innerHTML = P.map(function (p) {
       return '<a class="nav-dd-item" href="' + p.page + '">' +
-               '<span><span class="nm">' + p.name + '</span>' +
-               '<span class="ct">' + p.category + '</span></span>' +
+               '<span><span class="nm">' + p.name + '</span></span>' +
              '</a>';
     }).join("") +
     '<div class="nav-dd-foot"><a href="products.html">View all products →</a></div>';
